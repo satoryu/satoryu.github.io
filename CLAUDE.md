@@ -54,6 +54,7 @@ textlint のルールは日本語の文章規則を適用する:
 - `_cache/`: jekyll-linkpreview のキャッシュファイル
 - `assets/img/`: 画像、`assets/css/main.scss`: スタイルのエントリポイント、`assets/js/site.js`: ナビ・目次・GA イベント
 - `docs/`: 開発者向けドキュメント（サイトには公開されない）
+- `docs/positioning.md`: 何を売るかの定義。トップ・サービスの訴求を書くときは必ずこれに従い、書かれていない強みや実績を補わない
 
 ### 独自テーマ
 - `_layouts/`: `default`（骨格）、`home`、`page`、`post`、`blog`、`portfolio`、`contact`、`tags`、`categories`
