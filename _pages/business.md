@@ -198,7 +198,7 @@ Ruby、Ruby on Rails、Web API、Azure、WebExtensionsを使った、限定的�
 Webブラウザ拡張機能の開発を行っています。
 標準技術であるWebExtensionsを使った拡張機能の開発が可能ですので、Chromeに限らず、Firefox、Edgeなどのブラウザにも対応可能です。
 
-NPO法人OVAL様の「SOSフィルター」のChrome拡張機能の開発を行いました。
+NPO法人OVA様の「SOSフィルター」のChrome拡張機能の開発を行いました。
 個人開発のChrome拡張やOSSについては[ポートフォリオ](/portfolio/)をご覧ください。
 
 {% linkpreview "https://sos-filter.ova-japan.org/" %}
