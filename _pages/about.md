@@ -10,7 +10,7 @@ excerpt: |
   現在、株式会社ホロラボにて建設業界をメインとする受託開発を行っている。
   社外では、Ruby、OSS開発、スクラムやアジャイル開発などを中心にコミュニティ活動を行っている。
   人の役に立つことにソフトウェアエンジニアを主軸として、さまざまな業務を担当。
-  実務を通じた自己研鑽のために個人事業主としても、プログラマーとしてソフトウェア開発をしている。
+  個人事業主（屋号: 佐藤流）としても、ソフトウェア開発の技術相談と開発支援を行っている。
 
 permalink: /about/
 show_excerpt: true
@@ -40,7 +40,7 @@ show_excerpt: true
 | 2009 | 3   | 名古屋大学 情報科学研究科 博士後期課程 単位取得退学 |
 | 2006 | 4   | 名古屋大学 情報科学研究科 博士後期課程 入学         |
 | 2006 | 3   | 名古屋大学 情報科学研究科 博士前期課程 修了         |
-| 2004 | 4   | 名古屋大学 情報科学研究科 博士前記課程 入学         |
+| 2004 | 4   | 名古屋大学 情報科学研究科 博士前期課程 入学         |
 | 2004 | 3   | 群馬大学 工学部 情報工学科 卒業                     |
 | 2002 | 4   | 群馬大学 工学部 情報工学科 編入                     |
 | 2002 | 3   | 国立木更津工業高等専門学校 情報工学科 卒業          |
@@ -66,7 +66,7 @@ show_excerpt: true
 - Capybara
 - Laravel
 - Spring Boot
-- Symphony
+- Symfony
 - jQuery
 
 ### データベース
@@ -122,6 +122,7 @@ show_excerpt: true
 
 ## :art: OSS 活動
 
+- [ruby-docx/docx: a ruby library/gem for interacting with .docx files](https://github.com/ruby-docx/docx)（メンテナ）
 - [rakuten-ws/rws-ruby-sdk: Ruby Client for Rakuten Web Service](https://github.com/rakuten-ws/rws-ruby-sdk)
 - [ruby-ldap/ruby-net-ldap: Pure Ruby LDAP library](https://github.com/ruby-ldap/ruby-net-ldap)
 - [roma/roma: ROMA: A Distributed Key-Value Store in Ruby](https://github.com/roma/roma)
