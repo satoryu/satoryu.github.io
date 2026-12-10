@@ -110,7 +110,7 @@ sections:
       - name: SOSフィルター（Chrome拡張）
         role: 開発
         kind: 受託開発
-        client: NPO法人OVAL 様
+        client: NPO法人OVA 様
         featured: true
         status: 公開中
         summary: 検索キーワードから、悩みを抱えた人に相談窓口の情報を届けるブラウザ拡張。WebExtensions の標準技術で実装し、複数ブラウザへの展開を見据えた構成にしました。
