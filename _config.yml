@@ -1,8 +1,8 @@
 # サイト基本設定
 title: satoryu.com
 name: 佐藤 竜也
-tagline: ゴールから逆算して、ソフトウェア開発を前に進める
-description: 佐藤竜也（satoryu）の個人サイト。いつまでに、どういう状態になっていたいかを定義し、ゴールから逆算して、技術選定から実装まで開発を前に進めます。15年以上のWeb開発と受託開発の経験をもとに、個人事業として支援しています。
+tagline: 期日から逆算して、ソフトウェア開発を前に進める
+description: 佐藤竜也（satoryu）の個人サイト。いつまでに、どういう状態になっていたいかを定義し、期日から逆算して、技術選定から実装まで開発を前に進めます。15年以上のWeb開発と受託開発の経験をもとに、個人事業として支援しています。
 email: satoryu.1981@gmail.com
 url: "https://www.satoryu.com"
 baseurl: ""
@@ -21,7 +21,7 @@ author:
   handle: satoryu
   nickname: さとりゅう
   avatar: /assets/img/profile.jpeg
-  bio: プログラマー。Ruby / Ruby on Rails での Web 開発を 15 年以上。Ruby の docx gem メンテナ。ゴールから逆算して、技術選定から実装まで開発を前に進める支援を、個人事業として行っています。
+  bio: プログラマー。Ruby / Ruby on Rails での Web 開発を 15 年以上。Ruby の docx gem メンテナ。期日から逆算して、技術選定から実装まで開発を前に進める支援を、個人事業として行っています。
   location: 東京
   email: satoryu.1981@gmail.com
 
